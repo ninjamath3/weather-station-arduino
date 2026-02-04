@@ -1,6 +1,6 @@
 # Arduino Weather Station
 
-Professional Arduino weather station project that collects and displays real-time environmental data from connected sensors. Designed for modular development and easy extension.
+An Arduino weather station project that collects and displays real-time environmental data from connected sensors. Designed for modular development and easy extension.
 
 ## Overview
 
